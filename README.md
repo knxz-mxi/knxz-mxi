@@ -1,6 +1,9 @@
 # ─── ⋆⋅☆⋅⋆ ───
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=knxz-mxi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="kenxzo's stats" />
+  <a href="https://github.com/knxz-mxi">
+    <img src="https://github-readme-stats.vercel.app/api?username=knxz-mxi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="kenxzo's stats" />
+  </a>
 </p>
 
 # hi, i'm kenxzo.mxi ✦
@@ -23,22 +26,7 @@ i write scripts, break systems, and occasionally push directly to main branch. c
 
 ```lua
 local developer = {
-    languages = { "Lua", "JavaScript", "TypeScript", "Python", "C++" },
-    frameworks = { "Qbox Core", "React", "Next.js" },
-    tools = { "Blender", "Marvelous Designer", "Photoshop", "VS Code" }
-}## Hi there 👋
-
-<!--
-**knxz-mxi/knxz-mxi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    languages = { "Lua", "JavaScript", "TypeScript", "Python", "C++" }, --
+    frameworks = { "Qbox Core", "React", "Next.js" }, --
+    tools = { "Blender", "Marvelous Designer", "Photoshop", "VS Code" } --
+}
