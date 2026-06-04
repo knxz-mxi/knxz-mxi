@@ -1,11 +1,5 @@
 # ─── ⋆⋅☆⋅⋆ ───
-
-<p align="center">
-  <a href="https://github.com/knxz-mxi">
-    <img src="https://github-readme-stats.vercel.app/api?username=knxz-mxi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="kenxzo's stats" />
-  </a>
-</p>
-
+[![kenxzo's GitHub stats](https://github-readme-stats.vercel.app/api?username=knxz-mxi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)](https://github.com/knxz-mxi)
 # hi, i'm kenxzo.mxi ✦
 > `initializing_identity... [OK]`
 > *turning caffeine and overthinking into executable lines of code.* fr.
